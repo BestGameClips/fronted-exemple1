@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AutoLauncher">
+  <defs>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c4b3ff"/><stop offset="1" stop-color="#8f74ff"/></linearGradient>
+    <linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#5a3fe0"/></linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b3fd1"/><stop offset="1" stop-color="#3a27a0"/></linearGradient>
+  </defs>
+  <!-- cube isométrique : dessus clair, face avant, face de droite plus sombre -->
+  <path d="M32 4 56 18 32 32 8 18Z" fill="url(#t)"/>
+  <path d="M8 18 32 32V60L8 46Z" fill="url(#l)"/>
+  <path d="M56 18 32 32V60L56 46Z" fill="url(#r)"/>
+  <path d="M32 4 56 18V46L32 60 8 46V18Z" fill="none" stroke="#1b1244" stroke-opacity=".55" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- flèche « lancer » sur la face avant (suit l'inclinaison de la face) -->
+  <path d="M14.5 29.8 27 37.1 14.5 44.4Z" fill="#fff"/>
+  <!-- petits « pixels » sur la face de droite -->
+  <g fill="#ffffff" opacity=".35"><rect x="39" y="38" width="3" height="3"/><rect x="45" y="34" width="3" height="3"/><rect x="45" y="42" width="3" height="3"/></g>
+</svg>

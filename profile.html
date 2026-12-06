@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<link href="logo.svg" rel="icon" type="image/svg+xml"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="/manifest.webmanifest" rel="manifest"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Mon profil · AutoLauncher</title>
+<link href="site_42a013120e.css" rel="stylesheet"/>
+<link href="account_f1b8058f64.css" rel="stylesheet"/>
+<link href="profile_f1b8058f64.css" rel="stylesheet"/>
+</head>
+<body><canvas aria-hidden="true" height="950" id="mcbg" style="position: fixed; inset: 0px; width: 100%; height: 100%; z-index: -1; pointer-events: none;" width="1440"></canvas>
+<div class="wrap">
+<nav class="nav">
+<a class="brand" href="index.html"><img alt="" class="logo" height="32" src="logo.svg" width="32"/>AutoLauncher</a>
+<div class="cta">
+<a class="btn" href="app.html">Configurateur</a>
+<button class="btn" id="logoutBtn" type="button">Déconnexion</button>
+</div>
+</nav>
+</div>
+<main class="pf wrap">
+<!-- En-tête : aperçu du profil, mis à jour en direct -->
+<header class="pf-hero">
+<div aria-hidden="true" class="pf-hero-av" id="heroAvatar">B</div>
+<div class="pf-hero-txt">
+<p class="pf-kicker">Mon profil</p>
+<h1 id="heroName">BestGameClips_</h1>
+<p class="pf-handle" id="heroHandle">@BestGameClips_ · Membre depuis décembre 2026</p>
+<p class="pf-bio" hidden="" id="heroBio"></p>
+</div>
+<div class="pf-hero-badges" id="heroBadges"><span class="chip warn"><i class="dot"></i>A2F désactivée</span><span class="chip">Launcher v2</span></div>
+</header>
+<div class="pf-layout">
+<nav aria-label="Sections du compte" class="pf-side">
+<a aria-current="true" class="on" href="#sProfile"><svg viewbox="0 0 24 24"><circle cx="12" cy="8.5" r="3.8"></circle><path d="M4.5 20c1.2-3.6 4-5.5 7.5-5.5s6.3 1.9 7.5 5.5"></path></svg>Profil</a>
+<a class="" href="#sLauncher"><svg viewbox="0 0 24 24"><rect height="13" rx="2.5" width="17" x="3.5" y="4.5"></rect><path d="M8.5 21h7M12 17.5V21M10 9l4 2-4 2z"></path></svg>Mon launcher</a>
+<a href="#sPassword"><svg viewbox="0 0 24 24"><rect height="10" rx="2.5" width="15" x="4.5" y="10.5"></rect><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"></path></svg>Mot de passe</a>
+<a class="" href="#sTfa"><svg viewbox="0 0 24 24"><path d="M12 3.5l7 3v5.2c0 4.3-3 7.6-7 8.8-4-1.2-7-4.5-7-8.8V6.5z"></path><path d="M9 12l2.2 2.2L15.5 10"></path></svg>Double authentification</a>
+<hr/>
+<a href="faq.html"><svg viewbox="0 0 24 24"><circle cx="12" cy="12" r="8.5"></circle><path d="M9.7 9.5a2.4 2.4 0 1 1 3.3 2.2c-.6.3-1 .8-1 1.5v.5M12 16.8v.2"></path></svg>Aide (FAQ)</a>
+</nav>
+<div class="pf-main">
+<!-- Profil -->
+<section aria-labelledby="hProfile" class="pfcard" id="sProfile">
+<div class="pfhead">
+<h2 id="hProfile">Profil</h2>
+<p>Ce qui s'affiche sur ton compte.</p>
+</div>
+<form autocomplete="off" class="pform" id="profileForm" novalidate="">
+<div class="avatar-row" id="avatarDrop">
+<label class="avatar" for="avatarFile" title="Changer la photo">
+<span aria-hidden="true" class="avatar-img" id="avatar">B</span>
+<span aria-hidden="true" class="avatar-over"><svg viewbox="0 0 24 24"><path d="M4 8.5A2.5 2.5 0 0 1 6.5 6h1.6l1.4-2h5l1.4 2h1.6A2.5 2.5 0 0 1 20 8.5v8a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5z"></path><circle cx="12" cy="12.5" r="3.4"></circle></svg></span>
+<span class="sr">Changer la photo de profil</span>
+</label>
+<div class="avatar-actions">
+<p class="flabel">Photo de profil</p>
+<div class="btnrow">
+<button class="btn small" id="avatarPick" type="button">Choisir une image</button>
+<input accept="image/png,image/jpeg,image/webp" class="sr" id="avatarFile" tabindex="-1" type="file"/>
+<button class="btn small ghost" hidden="" id="avatarRemove" type="button">Retirer</button>
+</div>
+<p class="fhint">PNG, JPG ou WebP, 8 Mo maximum. Recadrée en carré au centre. Tu peux aussi la glisser ici.</p>
+</div>
+</div>
+<div class="grid2">
+<div class="field">
+<div class="lrow"><label for="fDisplayName">Nom affiché</label><span aria-hidden="true" class="counter" id="cntName">0 / 30</span></div>
+<div class="ctl"><input autocomplete="nickname" id="fDisplayName" maxlength="30" name="displayName" placeholder="BestGameClips_"/></div>
+</div>
+<div class="field">
+<label for="fEmail">Adresse e-mail <span class="opt">(facultative)</span></label>
+<div class="ctl"><input aria-describedby="emailHint emailErr" autocomplete="email" id="fEmail" maxlength="254" name="email" placeholder="toi@exemple.fr" type="email"/></div>
+<p aria-live="polite" class="ferr" id="emailErr"></p>
+</div>
+</div>
+<p class="fhint note" id="emailHint">L'adresse e-mail est seulement enregistrée sur ton compte. Elle n'est pas vérifiée et ne permet pas de réinitialiser ton mot de passe.</p>
+<div class="field">
+<div class="lrow"><label for="fBio">Présentation</label><span aria-hidden="true" class="counter" id="cntBio">0 / 200</span></div>
+<div class="ctl"><textarea id="fBio" maxlength="200" name="bio" placeholder="Une phrase sur toi ou ton serveur" rows="3"></textarea></div>
+</div>
+<div class="field">
+<p class="flabel" id="lblAccent">Couleur du profil</p>
+<div aria-labelledby="lblAccent" class="color-row" role="group">
+<div class="swatches" id="swatches">
+<button aria-label="Couleur par défaut (violet)" aria-pressed="true" id="accentReset" style="--c:#7c5cff" title="Par défaut (violet)" type="button"></button>
+<button aria-label="Couleur #3b82f6" aria-pressed="false" data-color="#3b82f6" style="--c:#3b82f6" title="#3b82f6" type="button"></button><button aria-label="Couleur #06b6d4" aria-pressed="false" data-color="#06b6d4" style="--c:#06b6d4" title="#06b6d4" type="button"></button><button aria-label="Couleur #22c55e" aria-pressed="false" data-color="#22c55e" style="--c:#22c55e" title="#22c55e" type="button"></button><button aria-label="Couleur #eab308" aria-pressed="false" data-color="#eab308" style="--c:#eab308" title="#eab308" type="button"></button><button aria-label="Couleur #f97316" aria-pressed="false" data-color="#f97316" style="--c:#f97316" title="#f97316" type="button"></button><button aria-label="Couleur #ef4444" aria-pressed="false" data-color="#ef4444" style="--c:#ef4444" title="#ef4444" type="button"></button><button aria-label="Couleur #ec4899" aria-pressed="false" data-color="#ec4899" style="--c:#ec4899" title="#ec4899" type="button"></button></div>
+<label class="custom-color" id="customColor" title="Couleur personnalisée">
+<input aria-label="Couleur personnalisée" data-reset="1" name="accent" type="color" value="#7c5cff"/>
+<span>Autre couleur</span>
+</label>
+</div>
+</div>
+<div class="savebar">
+<span aria-live="polite" class="msg" id="profileMsg" role="status"></span>
+<button class="btn primary" id="saveProfile">Enregistrer</button>
+</div>
+</form>
+</section>
+<!-- Mon launcher -->
+<section aria-labelledby="hLauncher" class="pfcard" id="sLauncher">
+<div class="pfhead">
+<h2 id="hLauncher">Mon launcher</h2>
+<p>Ta configuration et la dernière version publiée.</p>
+</div>
+<div aria-live="polite" id="launcherBox"><div class="lcard"><div aria-hidden="true" class="ltile" style="--lc:#7c5cff">S</div><div class="lbody"><div class="lhead"><strong>Sulvania</strong><span class="chip ok"><i class="dot"></i>Version 2 publiée</span></div><div class="chips"><span class="chip acc"><i class="swatch" style="background:#7c5cff"></i>Thème Nuit</span><span class="chip">Minecraft 26.3</span><span class="chip">Spigot</span><span class="chip">dedication-guide.tun.ply.gg</span></div><p class="linfo">Dernière publication le <b>5 décembre 2026 à 21:15</b>. Tes joueurs voient un bouton « Mise à jour » en bas à gauche de leur launcher dès que tu publies une nouvelle version.</p><div class="lactions"><a class="btn primary" href="app.html"><svg aria-hidden="true" class="bi" viewbox="0 0 24 24"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z"></path></svg>Modifier mon launcher</a><a class="btn" href="launchers/03790b4c47cd7a7ce6176f3f.jar"><svg aria-hidden="true" class="bi" viewbox="0 0 24 24"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"></path></svg>Télécharger le .jar</a><a class="btn" href="launchers/03790b4c47cd7a7ce6176f3f.exe"><svg aria-hidden="true" class="bi" viewbox="0 0 24 24"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"></path></svg>Télécharger le .exe</a></div></div></div></div>
+</section>
+<!-- Mot de passe -->
+<section aria-labelledby="hPassword" class="pfcard" id="sPassword">
+<div class="pfhead">
+<h2 id="hPassword">Mot de passe</h2>
+<p>Tes autres appareils seront déconnectés après le changement.</p>
+</div>
+<form autocomplete="off" class="pform" id="pwForm" novalidate="">
+<input autocomplete="username" hidden="" name="username" type="text"/>
+<div class="field narrow">
+<label for="pwCurrent">Mot de passe actuel</label>
+<div class="ctl has-eye"><input aria-describedby="pwCurrentErr" autocomplete="current-password" id="pwCurrent" maxlength="128" name="current" required="" type="password"/>
+<button aria-label="Afficher le mot de passe" aria-pressed="false" class="eye" type="button"><svg aria-hidden="true" class="i-show" viewbox="0 0 24 24"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"></path><circle cx="12" cy="12" r="3"></circle></svg><svg aria-hidden="true" class="i-hide" viewbox="0 0 24 24"><path d="M3 3l18 18M10.6 5.6A9.6 9.6 0 0 1 12 5.5c6 0 9.5 6.5 9.5 6.5a16 16 0 0 1-3 3.8M6.4 6.9C3.9 8.5 2.5 12 2.5 12s3.5 6.5 9.5 6.5c1.6 0 3-.4 4.2-1M9.9 9.9a3 3 0 0 0 4.2 4.2"></path></svg></button></div>
+<p aria-live="polite" class="ferr" id="pwCurrentErr"></p>
+</div>
+<div class="grid2">
+<div class="field">
+<label for="pwNext">Nouveau mot de passe</label>
+<div class="ctl has-eye"><input aria-describedby="pwNextErr pwStrengthLabel" autocomplete="new-password" id="pwNext" maxlength="128" minlength="8" name="next" required="" type="password"/>
+<button aria-label="Afficher le mot de passe" aria-pressed="false" class="eye" type="button"><svg aria-hidden="true" class="i-show" viewbox="0 0 24 24"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"></path><circle cx="12" cy="12" r="3"></circle></svg><svg aria-hidden="true" class="i-hide" viewbox="0 0 24 24"><path d="M3 3l18 18M10.6 5.6A9.6 9.6 0 0 1 12 5.5c6 0 9.5 6.5 9.5 6.5a16 16 0 0 1-3 3.8M6.4 6.9C3.9 8.5 2.5 12 2.5 12s3.5 6.5 9.5 6.5c1.6 0 3-.4 4.2-1M9.9 9.9a3 3 0 0 0 4.2 4.2"></path></svg></button></div>
+<div class="meter" id="pwStrength"><div aria-hidden="true" class="bars"><i></i><i></i><i></i><i></i></div><span class="mlabel" id="pwStrengthLabel">8 caractères min.</span></div>
+<p aria-live="polite" class="ferr" id="pwNextErr"></p>
+</div>
+<div class="field">
+<label for="pwAgain">Confirmer</label>
+<div class="ctl has-eye"><input aria-describedby="pwAgainErr" autocomplete="new-password" id="pwAgain" maxlength="128" minlength="8" name="again" required="" type="password"/>
+<button aria-label="Afficher le mot de passe" aria-pressed="false" class="eye" type="button"><svg aria-hidden="true" class="i-show" viewbox="0 0 24 24"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"></path><circle cx="12" cy="12" r="3"></circle></svg><svg aria-hidden="true" class="i-hide" viewbox="0 0 24 24"><path d="M3 3l18 18M10.6 5.6A9.6 9.6 0 0 1 12 5.5c6 0 9.5 6.5 9.5 6.5a16 16 0 0 1-3 3.8M6.4 6.9C3.9 8.5 2.5 12 2.5 12s3.5 6.5 9.5 6.5c1.6 0 3-.4 4.2-1M9.9 9.9a3 3 0 0 0 4.2 4.2"></path></svg></button></div>
+<p aria-live="polite" class="ferr" id="pwAgainErr"></p>
+</div>
+</div>
+<div class="savebar">
+<span aria-live="polite" class="msg" id="pwMsg" role="status"></span>
+<button class="btn primary" id="savePw">Changer le mot de passe</button>
+</div>
+</form>
+</section>
+<!-- Double authentification -->
+<section aria-labelledby="hSecurity" class="pfcard" id="sTfa">
+<div class="pfhead">
+<h2 id="hSecurity">Double authentification (A2F)</h2>
+<p>Un code à 6 chiffres généré par ton téléphone est demandé en plus du mot de passe.</p>
+</div>
+<div id="tfaBox"><div class="tfa-state"><span class="ic"><svg aria-hidden="true" class="" viewbox="0 0 24 24"><path d="M12 3.5l7 3v5.2c0 4.3-3 7.6-7 8.8-4-1.2-7-4.5-7-8.8V6.5z"></path></svg></span><div class="txt"><b>Désactivée</b><span>Ton compte n'est protégé que par ton mot de passe.</span></div><div class="lactions"><button class="btn primary" type="button">Activer l'A2F</button></div></div></div>
+</section>
+</div>
+</div>
+</main>
+<div aria-atomic="false" aria-live="polite" class="toasts" id="toast"></div>
+<script src="vendor/qrcodegen.js"></script>
+<script src="profile_f1b8058f64.js"></script>
+<script defer="" src="bg_9ee912404a.js"></script>
+<button aria-pressed="true" id="mcbg-toggle" style="position: fixed; right: 14px; bottom: 14px; z-index: 40; font: 600 12px system-ui, sans-serif; color: rgb(207, 203, 230); cursor: pointer; background: rgba(20, 18, 29, 0.82); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 99px; padding: 6px 12px; backdrop-filter: blur(6px);" title="Mettre le fond en pause" type="button">⏸ Fond animé</button></body></html>

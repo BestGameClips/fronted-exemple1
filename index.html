@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<link href="logo.svg" rel="icon" type="image/svg+xml"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="/manifest.webmanifest" rel="manifest"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>AutoLauncher · Crée ton launcher Minecraft</title>
+<meta content="Crée et personnalise ton launcher Minecraft : thème, police, boutons, serveur. Télécharge-le en .jar ou .exe." name="description"/>
+<meta content="#0b0a11" name="theme-color"/>
+<link href="index.html" rel="canonical"/>
+<!-- Aperçu du lien (Discord, WhatsApp, Telegram, X, Facebook, iMessage…) -->
+<meta content="website" property="og:type"/>
+<meta content="AutoLauncher" property="og:site_name"/>
+<meta content="fr_FR" property="og:locale"/>
+<meta content="https://autolauncher.h-c.fr/" property="og:url"/>
+<meta content="AutoLauncher · Crée ton launcher Minecraft" property="og:title"/>
+<meta content="Thème, police, boutons, serveur : crée ton launcher Minecraft à ton image et télécharge-le en .jar ou .exe. Gratuit." property="og:description"/>
+<meta content="https://autolauncher.h-c.fr/promo/preview.png" property="og:image"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Page d'accueil d'AutoLauncher : crée ton launcher Minecraft à ton image" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="AutoLauncher · Crée ton launcher Minecraft" name="twitter:title"/>
+<meta content="Thème, police, boutons, serveur : crée ton launcher Minecraft à ton image et télécharge-le en .jar ou .exe. Gratuit." name="twitter:description"/>
+<meta content="https://autolauncher.h-c.fr/promo/preview.png" name="twitter:image"/>
+<link href="site_42a013120e.css" rel="stylesheet"/>
+<link href="preview_5a8f5460ab.css" rel="stylesheet"/>
+</head>
+<body><canvas aria-hidden="true" height="950" id="mcbg" style="position: fixed; inset: 0px; width: 100%; height: 100%; z-index: -1; pointer-events: none;" width="1440"></canvas>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="topbar">
+<span>Notre partenaire</span>
+<a class="badge" href="https://privahost.fr" rel="noopener" target="_blank" title="PrivaHost.fr">
+<img alt="PrivaHost.fr" height="20" src="partners/privahost.png" width="76"/>
+</a>
+<span aria-hidden="true" class="dot">·</span>
+<span class="credit">Créé par <a href="https://privahost.fr" rel="noopener" target="_blank">PrivaHost</a></span>
+</div>
+<header class="site-head stuck" id="siteHead">
+<div class="wrap">
+<nav aria-label="Navigation principale" class="nav">
+<a class="brand" href="index.html"><img alt="" class="logo" height="32" src="logo.svg" width="32"/>AutoLauncher</a>
+<div class="links">
+<a href="#fonctions">Fonctionnalités</a>
+<a class="opt" href="#designs">Designs</a>
+<a class="opt" href="#modpacks">Modpacks</a>
+<a href="#etapes">Comment ça marche</a>
+<a href="#offres">Offres</a>
+<a href="faq.html">FAQ</a>
+</div>
+<div class="cta" id="cta"><a class="btn primary" href="app.html">Ouvrir le configurateur</a></div>
+</nav>
+</div>
+</header>
+<main class="wrap" id="contenu">
+<section class="hero" id="hero" style="--demo: #3ecf7a;">
+<div>
+<span class="pill"><i aria-hidden="true"></i>Gratuit · .jar et .exe · Fabric, Spigot et modpacks</span>
+<h1>Ton launcher Minecraft, <em>à ton image.</em></h1>
+<p class="lead">Choisis le design, le thème, la police, les boutons et ton serveur. AutoLauncher te génère un launcher prêt à partager avec ta communauté.</p>
+<div class="actions" id="heroCta">
+<a class="btn primary big" href="app.html">Ouvrir mon configurateur<svg aria-hidden="true" class="arr" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="btn big" href="profile.html">Mon profil</a>
+</div>
+<ul class="checks">
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Sans coder</li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Aperçu en direct</li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Mises à jour en un clic</li>
+</ul>
+<p class="note">Le launcher généré fonctionne sous Java 8 et installe tout seul le bon Java pour ta version de Minecraft.</p>
+</div>
+<div class="mock">
+<div class="pv-frame" id="pvFrame">
+<div aria-hidden="true" class="preview" id="preview" style="--p-bg: #0f1a14; --p-panel: #17271e; --p-text: #e8f5ec; --p-muted: #8fb39b; --p-accent: #3ecf7a; background-image: linear-gradient(135deg, rgb(15, 26, 20), rgba(62, 207, 122, 0.275)); transform: scale(0.580208);">
+<div class="pv-titlebar"><span class="pv-tname">Mon launcher</span><span class="pv-tbtn">—</span><span class="pv-tbtn">✕</span></div>
+<div class="pv-body">
+<div class="pv-left">
+<div class="pv-title">Mon Serveur</div>
+<div class="pv-welcome">Bienvenue ! Rejoins la communauté et lance-toi dans l'aventure.</div>
+<div class="pv-chips">
+<span class="pv-chip">Minecraft 1.20.1</span>
+<span class="pv-chip pv-chip-acc">Spigot</span>
+<span class="pv-chip"><i></i>En ligne · 42/100 · 31 ms</span>
+</div>
+<div class="pv-addr">play.monserveur.fr</div>
+<div class="pv-links" id="pvLinks"><div class="pv-link" style="background: rgb(88, 101, 242); color: rgb(255, 255, 255);">Discord</div><div class="pv-link" style="background: rgb(62, 207, 122); color: rgb(255, 255, 255);">Site web</div><div class="pv-link" style="background: rgb(42, 74, 55); color: rgb(255, 255, 255);">Wiki</div></div>
+</div>
+<div class="pv-card">
+<div class="pv-who"><div class="pv-avatar">J</div><div><div class="pv-account">Joueur</div><div class="pv-sub">Compte Microsoft</div></div></div>
+<div class="pv-btn">Déconnexion</div>
+<div class="pv-muted pv-ram">Mémoire : 4 Go</div>
+<div class="pv-spacer"></div>
+<div class="pv-btn pv-play">JOUER</div>
+<div class="pv-bar"><span></span></div>
+</div></div>
+</div>
+</div>
+<div class="mock-bar">
+<p aria-live="polite" class="mock-caption" id="mockCaption">Thème Forêt</p>
+<div aria-label="Essayer un thème" class="swatches" id="swatches" role="group"><button aria-label="Thème Nuit" aria-pressed="false" style="--c: #7c5cff;" title="Thème Nuit" type="button"></button><button aria-label="Thème Forêt" aria-pressed="true" style="--c: #3ecf7a;" title="Thème Forêt" type="button"></button><button aria-label="Thème Océan" aria-pressed="false" style="--c: #33aaff;" title="Thème Océan" type="button"></button><button aria-label="Thème Lave" aria-pressed="false" style="--c: #ff6a3d;" title="Thème Lave" type="button"></button><button aria-label="Thème Clair" aria-pressed="false" style="--c: #4f6bff;" title="Thème Clair" type="button"></button></div>
+</div>
+</div>
+</section>
+<div class="facts rise in">
+<div><b>2</b><span>designs de launcher</span></div>
+<div><b>5</b><span>thèmes + couleur libre</span></div>
+<div><b>8</b><span>boutons de liens</span></div>
+<div><b>0 €</b><span>pour créer et télécharger</span></div>
+</div>
+<section class="block" id="fonctions">
+<div class="sec-head">
+<span class="eyebrow">Fonctionnalités</span>
+<h2>Tout ce qu'il faut, sans coder</h2>
+<p>Un configurateur avec aperçu en direct : ce que tu vois est ce que tes joueurs auront.</p>
+</div>
+<div class="grid">
+<div class="card rise in" style="--d:0"><div aria-hidden="true" class="ic"><svg focusable="false" viewbox="0 0 24 24"><circle cx="13.5" cy="6.5" fill="currentColor" r="1"></circle><circle cx="17.5" cy="10.5" fill="currentColor" r="1"></circle><circle cx="8.5" cy="7.5" fill="currentColor" r="1"></circle><circle cx="6.5" cy="12.5" fill="currentColor" r="1"></circle><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.93 0 1.65-.75 1.65-1.69 0-.44-.18-.84-.44-1.13-.29-.29-.44-.65-.44-1.12a1.64 1.64 0 0 1 1.67-1.67H16c3.05 0 5.56-2.5 5.56-5.55C21.96 6.01 17.46 2 12 2z"></path></svg></div><h3>Thèmes et couleurs</h3><p>Cinq thèmes, une couleur d'accent libre, ton logo et ton image de fond.</p></div>
+<div class="card rise in" style="--d:1"><div aria-hidden="true" class="ic"><svg focusable="false" viewbox="0 0 24 24"><polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" x2="15" y1="20" y2="20"></line><line x1="12" x2="12" y1="4" y2="20"></line></svg></div><h3>Polices au choix</h3><p>Choisis une police du système, ou téléverse la tienne : elle est embarquée dans le launcher.</p></div>
+<div class="card rise in" style="--d:2"><div aria-hidden="true" class="ic"><svg focusable="false" viewbox="0 0 24 24"><rect height="8" rx="4" width="18" x="3" y="8"></rect><line x1="8" x2="16" y1="12" y2="12"></line></svg></div><h3>Boutons à la carte</h3><p>Ajoute tes liens : Discord, boutique, règlement, vote… avec le texte et la couleur que tu veux.</p></div>
+<div class="card rise in" style="--d:3"><div aria-hidden="true" class="ic"><svg focusable="false" viewbox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><path d="M3.3 7 12 12l8.7-5"></path><path d="M12 22V12"></path></svg></div><h3>Vanilla, Fabric ou Spigot</h3><p>Choisis ta version de Minecraft. Fabric installe tes mods, ou ton modpack téléversé, tout seul ; avec Spigot, tes joueurs gardent un Minecraft normal et se connectent à ton serveur à plugins.</p></div>
+<div class="card rise in" style="--d:4"><div aria-hidden="true" class="ic"><svg focusable="false" viewbox="0 0 24 24"><rect height="8" rx="2" width="20" x="2" y="3"></rect><rect height="8" rx="2" width="20" x="2" y="13"></rect><line x1="6" x2="6.01" y1="7" y2="7"></line><line x1="6" x2="6.01" y1="17" y2="17"></line></svg></div><h3>Ton serveur</h3><p>Adresse du serveur, état en direct (en ligne, joueurs connectés) et connexion automatique au lancement du jeu.</p></div>
+<div class="card rise in" style="--d:5"><div aria-hidden="true" class="ic"><svg focusable="false" viewbox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg></div><h3>.jar ou .exe</h3><p>Télécharge ton launcher en un clic. Tu le modifies quand tu veux : ta config est gardée sur ton compte, et tes joueurs le mettent à jour d'un clic.</p></div>
+</div>
+</section>
+<section class="block" id="designs">
+<div class="sec-head">
+<span class="eyebrow">Designs</span>
+<h2>Classique ou Moderne : à toi de choisir</h2>
+<p>Deux mises en page complètes pour ton launcher. Tu peux changer de design à tout moment et publier la mise à jour.</p>
+</div>
+<div class="designs">
+<figure class="design rise in" style="--d:0">
+<div class="pv-frame">
+<div aria-hidden="true" class="preview" data-accent="#3ecf7a" data-theme="foret" style="--p-bg: #0f1a14; --p-panel: #17271e; --p-text: #e8f5ec; --p-muted: #8fb39b; --p-accent: #3ecf7a; background-image: linear-gradient(135deg, rgb(15, 26, 20), rgba(62, 207, 122, 0.275)); transform: scale(0.534375);">
+<div class="pv-titlebar"><span class="pv-tname">Mon launcher</span><span class="pv-tbtn">—</span><span class="pv-tbtn">✕</span></div>
+<div class="pv-body">
+<div class="pv-left">
+<div class="pv-title">Ma Faction</div>
+<div class="pv-welcome">Bienvenue ! Le serveur t'attend.</div>
+<div class="pv-chips">
+<span class="pv-chip">Minecraft 1.20.1</span>
+<span class="pv-chip pv-chip-acc">Fabric</span>
+<span class="pv-chip"><i></i>En ligne · 18/50 · 24 ms</span>
+</div>
+<div class="pv-addr">play.mafaction.fr</div>
+<div class="pv-links">
+<div class="pv-link" style="background:#5865f2;color:#fff">Discord</div>
+<div class="pv-link" style="background:#3ecf7a;color:#14131c">Site web</div>
+<div class="pv-link" style="background:#2a4a37;color:#fff">Wiki</div>
+<div class="pv-link" style="background:#f0b44c;color:#14131c">Vote</div>
+</div>
+</div>
+<div class="pv-card">
+<div class="pv-who"><div class="pv-avatar">S</div><div><div class="pv-account">Steve</div><div class="pv-sub">Compte Microsoft</div></div></div>
+<div class="pv-btn">Déconnexion</div>
+<div class="pv-muted pv-ram">Mémoire : 6 Go</div>
+<div class="pv-spacer"></div>
+<div class="pv-btn pv-play">JOUER</div>
+<div class="pv-bar"><span></span></div>
+</div></div>
+</div>
+</div>
+<figcaption>
+<h3>Classique <small>Simple et clair</small></h3>
+<p>La fenêtre d'origine : tes boutons à gauche, la carte du compte et le bouton Jouer à droite.</p>
+</figcaption>
+</figure>
+<figure class="design rise in" style="--d:1">
+<div class="pv-frame">
+<div aria-hidden="true" class="preview is-modern" data-accent="#33aaff" data-theme="ocean" style="--p-bg: #0a1622; --p-panel: #122436; --p-text: #e6f1fb; --p-muted: #86a7c4; --p-accent: #33aaff; background-image: radial-gradient(520px 420px at 78% 28%, rgba(51, 170, 255, 0.47), transparent), radial-gradient(420px 360px at 18% 100%, rgba(51, 170, 255, 0.275), transparent), linear-gradient(135deg, rgb(10, 22, 34), rgba(51, 170, 255, 0.42)); transform: scale(0.534375);">
+<div class="pm">
+<div class="pm-side">
+<div class="pm-av">A</div>
+<div class="pm-group">
+<div class="pm-ic sel"><svg viewbox="0 0 24 24"><path d="M3 11.5 12 3l9 8.5M6 10v10h12V10M10 20v-6h4v6"></path></svg></div>
+<div class="pm-ic"><svg viewbox="0 0 24 24"><path d="M3 6h7l2 2h9v11H3z"></path></svg></div>
+<div class="pm-ic"><svg viewbox="0 0 24 24"><circle cx="12" cy="12" r="3.5"></circle><circle cx="12" cy="12" r="7.5"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"></path></svg></div>
+</div>
+</div>
+<div class="pm-top"><span class="pv-tbtn">—</span><span class="pv-tbtn">✕</span></div>
+<div class="pm-hero">
+<span class="pm-tag">SERVEUR MINECRAFT  ·  1.21.4</span>
+<div class="pm-title" style="font-size:58px">Atlantis</div>
+<div class="pm-welcome">Explore, construis et rejoins une communauté active.</div>
+<div class="pm-row">
+<div class="pm-play">JOUER</div>
+<div class="pm-gear"><svg viewbox="0 0 24 24"><circle cx="12" cy="12" r="3.5"></circle><circle cx="12" cy="12" r="7.5"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"></path></svg></div>
+<span class="pm-pill"><i></i><span>En ligne · 64/200</span></span>
+</div>
+<div class="pm-bar"><span></span></div>
+</div>
+<div class="pm-account">
+<div class="pm-who"><div class="pm-av sm">A</div><div><div class="pv-account">Alex</div><div class="pv-sub">Compte Microsoft</div></div></div>
+<div class="pv-btn">Déconnexion</div>
+</div>
+<div class="pm-links"><div class="pm-links-t">LIENS UTILES</div><div class="pm-links-g">
+<div class="pv-link" style="background:#5865f2;color:#fff">Discord</div>
+<div class="pv-link" style="background:#33aaff;color:#14131c">Boutique</div>
+<div class="pv-link" style="background:#1d4163;color:#fff">Carte</div>
+<div class="pv-link" style="background:#f0b44c;color:#14131c">Vote</div>
+</div></div>
+</div>
+</div>
+</div>
+<figcaption>
+<h3>Moderne <small>Plein cadre</small></h3>
+<p>Ton image de fond en plein cadre (ou un décor à tes couleurs), une barre d'icônes, un grand titre et tes liens en cartes. Le menu du jeu est aussi modernisé.</p>
+</figcaption>
+</figure>
+</div>
+</section>
+<section class="block" id="modpacks">
+<div class="split">
+<div>
+<div class="sec-head">
+<span class="eyebrow">Modpacks et mises à jour</span>
+<h2>Ton modpack, installé tout seul chez tes joueurs</h2>
+<p>Téléverse ton modpack dans le configurateur : il est hébergé sur le site et installé automatiquement par ton launcher.</p>
+</div>
+<ul class="ticks">
+<li><span><b>.zip ou .mrpack</b> (export Modrinth), 200 Mo au maximum, avec tes dossiers mods, config, resourcepacks ou shaderpacks.</span></li>
+<li><span><b>Toujours à jour :</b> envoie une nouvelle version, tes joueurs la reçoivent au lancement suivant, sans nouveau launcher.</span></li>
+<li><span><b>Rien n'est écrasé :</b> seuls les fichiers du modpack sont remplacés, jamais ceux que le joueur a ajoutés.</span></li>
+<li><span><b>Launcher modifiable :</b> clique sur « Publier la mise à jour », tes joueurs voient un bouton « Mise à jour disponible ».</span></li>
+</ul>
+<p class="chips-note"><span class="chip">Fabric · testé sur la 1.20.1</span>Forge, NeoForge et Quilt ne sont pas gérés.</p>
+</div>
+<div aria-hidden="true" class="pack rise in">
+<div class="pack-file">
+<span class="fi"><svg viewbox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><path d="M3.3 7 12 12l8.7-5"></path><path d="M12 22V12"></path></svg></span>
+<span><b>aventure-v3.mrpack</b><small>Fabric · Minecraft 1.20.1 · 148 Mo</small></span>
+<span class="ok">Envoyé</span>
+</div>
+<ul class="pack-tree">
+<li><span>mods</span><span>86 fichiers</span></li>
+<li><span>config</span><span>124 fichiers</span></li>
+<li><span>resourcepacks</span><span>2 fichiers</span></li>
+<li><span>shaderpacks</span><span>1 fichier</span></li>
+</ul>
+<div class="pack-sync"><span class="dot"></span><span><b>Version 3 publiée</b>Installée chez tes joueurs à leur prochain lancement.</span></div>
+</div>
+</div>
+</section>
+<section class="block" id="etapes">
+<div class="sec-head">
+<span class="eyebrow">Comment ça marche</span>
+<h2>Trois étapes</h2>
+<p>Ton launcher est prêt en quelques minutes.</p>
+</div>
+<div class="steps">
+<div class="step rise in" style="--d:0"><h3>Crée ton compte</h3><p>Un nom d'utilisateur et un mot de passe suffisent. Ta configuration est sauvegardée automatiquement.</p></div>
+<div class="step rise in" style="--d:1"><h3>Personnalise</h3><p>Design, thème, police, boutons, serveur : l'aperçu se met à jour en direct pendant que tu règles.</p></div>
+<div class="step rise in" style="--d:2"><h3>Télécharge</h3><p>Récupère le .jar ou le .exe et partage-le avec tes joueurs.</p></div>
+</div>
+</section>
+<section class="offers" id="offres">
+<div class="offers-head">
+<span class="pill">Avec nos partenaires</span>
+<h2>Un serveur Minecraft prêt pour ton launcher</h2>
+<p class="sub">Héberge ton serveur en France, sans engagement, ou rejoins une communauté déjà en place.</p>
+</div>
+<div class="offers-grid">
+<div class="ocol">
+<a class="pcard" href="https://privahost.fr" rel="noopener" target="_blank">
+<span class="plogo"><img alt="PrivaHost.fr" height="24" src="partners/privahost.png" width="92"/></span>
+<span class="ptxt"><b>PrivaHost</b>Hébergeur français : VPS, serveurs de jeu et dédiés, à Grenoble.</span>
+</a>
+<div class="plans">
+<article class="plan reveal in" style="--d:0">
+<h3><small>Minecraft</small>Starter</h3>
+<p class="who">10 joueurs · pour débuter</p>
+<p class="price"><b data-count="2.99">2,99</b><span class="eur">€</span><small>/ mois HT</small></p>
+<ul class="specs">
+<li><span>3 vCPU</span><em style="--w:37%"></em></li>
+<li><span>5 Go de RAM</span><em style="--w:42%"></em></li>
+<li><span>30 Go de disque</span><em style="--w:38%"></em></li>
+</ul>
+<a class="btn" href="https://privahost.fr/checkout?offer=mc-starter" rel="noopener" target="_blank">Commander</a>
+</article>
+<article class="plan featured reveal in" style="--d:1">
+<span class="ribbon">Communautés en croissance</span>
+<h3><small>Minecraft</small>Pro</h3>
+<p class="who">20 joueurs · serveurs moddés</p>
+<p class="price"><b data-count="5.99">5,99</b><span class="eur">€</span><small>/ mois HT</small></p>
+<ul class="specs">
+<li><span>5 vCPU</span><em style="--w:62%"></em></li>
+<li><span>8 Go de RAM</span><em style="--w:67%"></em></li>
+<li><span>50 Go de disque</span><em style="--w:62%"></em></li>
+</ul>
+<a class="btn primary" href="https://privahost.fr/checkout?offer=mc-pro" rel="noopener" target="_blank">Commander</a>
+</article>
+<article class="plan reveal in" style="--d:2">
+<h3><small>Minecraft</small>Premium</h3>
+<p class="who">40 joueurs · gros modpacks</p>
+<p class="price"><b data-count="9.99">9,99</b><span class="eur">€</span><small>/ mois HT</small></p>
+<ul class="specs">
+<li><span>8 vCPU</span><em style="--w:100%"></em></li>
+<li><span>12 Go de RAM</span><em style="--w:100%"></em></li>
+<li><span>80 Go de disque</span><em style="--w:100%"></em></li>
+</ul>
+<a class="btn" href="https://privahost.fr/checkout?offer=mc-premium" rel="noopener" target="_blank">Commander</a>
+</article>
+</div>
+</div>
+<div class="ocol">
+<a class="pcard" href="https://zyranex.fr" rel="noopener" target="_blank">
+<span class="plogo"><img alt="ZYRANEX" height="19" src="partners/zyranex.webp" width="92"/></span>
+<span class="ptxt"><b>ZYRANEX</b>Serveur Minecraft Java communautaire, gratuit et 100 % français.</span>
+</a>
+<aside aria-label="Les offres de ZYRANEX" class="zpanel reveal in" style="--d:3">
+<div aria-hidden="true" class="zscene">
+<span class="cloud c1" data-pix="cloud"><svg aria-hidden="true" class="pix" viewbox="0 0 10 4"><rect fill="#ffffff" height="1" width="1" x="3" y="0"></rect><rect fill="#ffffff" height="1" width="1" x="4" y="0"></rect><rect fill="#ffffff" height="1" width="1" x="1" y="1"></rect><rect fill="#ffffff" height="1" width="1" x="2" y="1"></rect><rect fill="#ffffff" height="1" width="1" x="3" y="1"></rect><rect fill="#ffffff" height="1" width="1" x="4" y="1"></rect><rect fill="#ffffff" height="1" width="1" x="5" y="1"></rect><rect fill="#ffffff" height="1" width="1" x="6" y="1"></rect><rect fill="#ffffff" height="1" width="1" x="7" y="1"></rect><rect fill="#ffffff" height="1" width="1" x="0" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="1" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="2" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="3" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="4" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="5" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="6" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="7" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="8" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="9" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="1" y="3"></rect><rect fill="#ffffff" height="1" width="1" x="2" y="3"></rect><rect fill="#ffffff" height="1" width="1" x="3" y="3"></rect><rect fill="#ffffff" height="1" width="1" x="4" y="3"></rect><rect fill="#ffffff" height="1" width="1" x="5" y="3"></rect><rect fill="#ffffff" height="1" width="1" x="6" y="3"></rect><rect fill="#ffffff" height="1" width="1" x="7" y="3"></rect><rect fill="#ffffff" height="1" width="1" x="8" y="3"></rect></svg></span>
+<span class="cloud c2" data-pix="cloud"><svg aria-hidden="true" class="pix" viewbox="0 0 10 4"><rect fill="#ffffff" height="1" width="1" x="3" y="0"></rect><rect fill="#ffffff" height="1" width="1" x="4" y="0"></rect><rect fill="#ffffff" height="1" width="1" x="1" y="1"></rect><rect fill="#ffffff" height="1" width="1" x="2" y="1"></rect><rect fill="#ffffff" height="1" width="1" x="3" y="1"></rect><rect fill="#ffffff" height="1" width="1" x="4" y="1"></rect><rect fill="#ffffff" height="1" width="1" x="5" y="1"></rect><rect fill="#ffffff" height="1" width="1" x="6" y="1"></rect><rect fill="#ffffff" height="1" width="1" x="7" y="1"></rect><rect fill="#ffffff" height="1" width="1" x="0" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="1" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="2" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="3" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="4" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="5" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="6" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="7" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="8" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="9" y="2"></rect><rect fill="#ffffff" height="1" width="1" x="1" y="3"></rect><rect fill="#ffffff" height="1" width="1" x="2" y="3"></rect><rect fill="#ffffff" height="1" width="1" x="3" y="3"></rect><rect fill="#ffffff" height="1" width="1" x="4" y="3"></rect><rect fill="#ffffff" height="1" width="1" x="5" y="3"></rect><rect fill="#ffffff" height="1" width="1" x="6" y="3"></rect><rect fill="#ffffff" height="1" width="1" x="7" y="3"></rect><rect fill="#ffffff" height="1" width="1" x="8" y="3"></rect></svg></span>
+<span class="zfloat f1" data-pix="diamond"><svg aria-hidden="true" class="pix" viewbox="0 0 8 8"><rect fill="#0b6f78" height="1" width="1" x="2" y="0"></rect><rect fill="#0b6f78" height="1" width="1" x="3" y="0"></rect><rect fill="#0b6f78" height="1" width="1" x="4" y="0"></rect><rect fill="#0b6f78" height="1" width="1" x="5" y="0"></rect><rect fill="#0b6f78" height="1" width="1" x="1" y="1"></rect><rect fill="#c8fbff" height="1" width="1" x="2" y="1"></rect><rect fill="#c8fbff" height="1" width="1" x="3" y="1"></rect><rect fill="#2de2e6" height="1" width="1" x="4" y="1"></rect><rect fill="#2de2e6" height="1" width="1" x="5" y="1"></rect><rect fill="#0b6f78" height="1" width="1" x="6" y="1"></rect><rect fill="#0b6f78" height="1" width="1" x="0" y="2"></rect><rect fill="#c8fbff" height="1" width="1" x="1" y="2"></rect><rect fill="#2de2e6" height="1" width="1" x="2" y="2"></rect><rect fill="#2de2e6" height="1" width="1" x="3" y="2"></rect><rect fill="#2de2e6" height="1" width="1" x="4" y="2"></rect><rect fill="#17b6c4" height="1" width="1" x="5" y="2"></rect><rect fill="#17b6c4" height="1" width="1" x="6" y="2"></rect><rect fill="#0b6f78" height="1" width="1" x="7" y="2"></rect><rect fill="#0b6f78" height="1" width="1" x="0" y="3"></rect><rect fill="#2de2e6" height="1" width="1" x="1" y="3"></rect><rect fill="#2de2e6" height="1" width="1" x="2" y="3"></rect><rect fill="#2de2e6" height="1" width="1" x="3" y="3"></rect><rect fill="#17b6c4" height="1" width="1" x="4" y="3"></rect><rect fill="#17b6c4" height="1" width="1" x="5" y="3"></rect><rect fill="#17b6c4" height="1" width="1" x="6" y="3"></rect><rect fill="#0b6f78" height="1" width="1" x="7" y="3"></rect><rect fill="#0b6f78" height="1" width="1" x="1" y="4"></rect><rect fill="#2de2e6" height="1" width="1" x="2" y="4"></rect><rect fill="#17b6c4" height="1" width="1" x="3" y="4"></rect><rect fill="#17b6c4" height="1" width="1" x="4" y="4"></rect><rect fill="#17b6c4" height="1" width="1" x="5" y="4"></rect><rect fill="#0b6f78" height="1" width="1" x="6" y="4"></rect><rect fill="#0b6f78" height="1" width="1" x="2" y="5"></rect><rect fill="#17b6c4" height="1" width="1" x="3" y="5"></rect><rect fill="#17b6c4" height="1" width="1" x="4" y="5"></rect><rect fill="#0b6f78" height="1" width="1" x="5" y="5"></rect><rect fill="#0b6f78" height="1" width="1" x="3" y="6"></rect><rect fill="#0b6f78" height="1" width="1" x="4" y="6"></rect></svg></span>
+<span class="zfloat f2" data-pix="xp"><svg aria-hidden="true" class="pix" viewbox="0 0 8 8"><rect fill="#3d9a14" height="1" width="1" x="2" y="0"></rect><rect fill="#3d9a14" height="1" width="1" x="3" y="0"></rect><rect fill="#3d9a14" height="1" width="1" x="4" y="0"></rect><rect fill="#3d9a14" height="1" width="1" x="5" y="0"></rect><rect fill="#3d9a14" height="1" width="1" x="1" y="1"></rect><rect fill="#e4ff9a" height="1" width="1" x="2" y="1"></rect><rect fill="#e4ff9a" height="1" width="1" x="3" y="1"></rect><rect fill="#7ee02b" height="1" width="1" x="4" y="1"></rect><rect fill="#7ee02b" height="1" width="1" x="5" y="1"></rect><rect fill="#3d9a14" height="1" width="1" x="6" y="1"></rect><rect fill="#3d9a14" height="1" width="1" x="0" y="2"></rect><rect fill="#e4ff9a" height="1" width="1" x="1" y="2"></rect><rect fill="#e4ff9a" height="1" width="1" x="2" y="2"></rect><rect fill="#7ee02b" height="1" width="1" x="3" y="2"></rect><rect fill="#7ee02b" height="1" width="1" x="4" y="2"></rect><rect fill="#7ee02b" height="1" width="1" x="5" y="2"></rect><rect fill="#7ee02b" height="1" width="1" x="6" y="2"></rect><rect fill="#3d9a14" height="1" width="1" x="7" y="2"></rect><rect fill="#3d9a14" height="1" width="1" x="0" y="3"></rect><rect fill="#e4ff9a" height="1" width="1" x="1" y="3"></rect><rect fill="#7ee02b" height="1" width="1" x="2" y="3"></rect><rect fill="#7ee02b" height="1" width="1" x="3" y="3"></rect><rect fill="#7ee02b" height="1" width="1" x="4" y="3"></rect><rect fill="#7ee02b" height="1" width="1" x="5" y="3"></rect><rect fill="#7ee02b" height="1" width="1" x="6" y="3"></rect><rect fill="#3d9a14" height="1" width="1" x="7" y="3"></rect><rect fill="#3d9a14" height="1" width="1" x="0" y="4"></rect><rect fill="#7ee02b" height="1" width="1" x="1" y="4"></rect><rect fill="#7ee02b" height="1" width="1" x="2" y="4"></rect><rect fill="#7ee02b" height="1" width="1" x="3" y="4"></rect><rect fill="#7ee02b" height="1" width="1" x="4" y="4"></rect><rect fill="#7ee02b" height="1" width="1" x="5" y="4"></rect><rect fill="#3d9a14" height="1" width="1" x="6" y="4"></rect><rect fill="#3d9a14" height="1" width="1" x="7" y="4"></rect><rect fill="#3d9a14" height="1" width="1" x="0" y="5"></rect><rect fill="#7ee02b" height="1" width="1" x="1" y="5"></rect><rect fill="#7ee02b" height="1" width="1" x="2" y="5"></rect><rect fill="#7ee02b" height="1" width="1" x="3" y="5"></rect><rect fill="#7ee02b" height="1" width="1" x="4" y="5"></rect><rect fill="#7ee02b" height="1" width="1" x="5" y="5"></rect><rect fill="#7ee02b" height="1" width="1" x="6" y="5"></rect><rect fill="#3d9a14" height="1" width="1" x="7" y="5"></rect><rect fill="#3d9a14" height="1" width="1" x="1" y="6"></rect><rect fill="#7ee02b" height="1" width="1" x="2" y="6"></rect><rect fill="#7ee02b" height="1" width="1" x="3" y="6"></rect><rect fill="#7ee02b" height="1" width="1" x="4" y="6"></rect><rect fill="#7ee02b" height="1" width="1" x="5" y="6"></rect><rect fill="#3d9a14" height="1" width="1" x="6" y="6"></rect><rect fill="#3d9a14" height="1" width="1" x="2" y="7"></rect><rect fill="#3d9a14" height="1" width="1" x="3" y="7"></rect><rect fill="#3d9a14" height="1" width="1" x="4" y="7"></rect><rect fill="#3d9a14" height="1" width="1" x="5" y="7"></rect></svg></span>
+<canvas class="ground" height="5" id="ground" width="32"></canvas>
+</div>
+<h3>Les offres de ZYRANEX</h3>
+<button class="zip" id="zip" title="Copier l'adresse du serveur" type="button">
+<span>play.zyranex.fr</span><em id="zipState">Copier</em>
+</button>
+<ul class="zlist">
+<li><span class="zi" data-pix="diamond"><svg aria-hidden="true" class="pix" viewbox="0 0 8 8"><rect fill="#0b6f78" height="1" width="1" x="2" y="0"></rect><rect fill="#0b6f78" height="1" width="1" x="3" y="0"></rect><rect fill="#0b6f78" height="1" width="1" x="4" y="0"></rect><rect fill="#0b6f78" height="1" width="1" x="5" y="0"></rect><rect fill="#0b6f78" height="1" width="1" x="1" y="1"></rect><rect fill="#c8fbff" height="1" width="1" x="2" y="1"></rect><rect fill="#c8fbff" height="1" width="1" x="3" y="1"></rect><rect fill="#2de2e6" height="1" width="1" x="4" y="1"></rect><rect fill="#2de2e6" height="1" width="1" x="5" y="1"></rect><rect fill="#0b6f78" height="1" width="1" x="6" y="1"></rect><rect fill="#0b6f78" height="1" width="1" x="0" y="2"></rect><rect fill="#c8fbff" height="1" width="1" x="1" y="2"></rect><rect fill="#2de2e6" height="1" width="1" x="2" y="2"></rect><rect fill="#2de2e6" height="1" width="1" x="3" y="2"></rect><rect fill="#2de2e6" height="1" width="1" x="4" y="2"></rect><rect fill="#17b6c4" height="1" width="1" x="5" y="2"></rect><rect fill="#17b6c4" height="1" width="1" x="6" y="2"></rect><rect fill="#0b6f78" height="1" width="1" x="7" y="2"></rect><rect fill="#0b6f78" height="1" width="1" x="0" y="3"></rect><rect fill="#2de2e6" height="1" width="1" x="1" y="3"></rect><rect fill="#2de2e6" height="1" width="1" x="2" y="3"></rect><rect fill="#2de2e6" height="1" width="1" x="3" y="3"></rect><rect fill="#17b6c4" height="1" width="1" x="4" y="3"></rect><rect fill="#17b6c4" height="1" width="1" x="5" y="3"></rect><rect fill="#17b6c4" height="1" width="1" x="6" y="3"></rect><rect fill="#0b6f78" height="1" width="1" x="7" y="3"></rect><rect fill="#0b6f78" height="1" width="1" x="1" y="4"></rect><rect fill="#2de2e6" height="1" width="1" x="2" y="4"></rect><rect fill="#17b6c4" height="1" width="1" x="3" y="4"></rect><rect fill="#17b6c4" height="1" width="1" x="4" y="4"></rect><rect fill="#17b6c4" height="1" width="1" x="5" y="4"></rect><rect fill="#0b6f78" height="1" width="1" x="6" y="4"></rect><rect fill="#0b6f78" height="1" width="1" x="2" y="5"></rect><rect fill="#17b6c4" height="1" width="1" x="3" y="5"></rect><rect fill="#17b6c4" height="1" width="1" x="4" y="5"></rect><rect fill="#0b6f78" height="1" width="1" x="5" y="5"></rect><rect fill="#0b6f78" height="1" width="1" x="3" y="6"></rect><rect fill="#0b6f78" height="1" width="1" x="4" y="6"></rect></svg></span><div><b>Gratuit pour jouer</b>Rejoindre, jouer et voter ne coûtent rien.</div></li>
+<li><span class="zi" data-pix="flag"><svg aria-hidden="true" class="pix" viewbox="0 0 8 8"><rect fill="#1b1f2a" height="1" width="1" x="0" y="0"></rect><rect fill="#1b1f2a" height="1" width="1" x="1" y="0"></rect><rect fill="#1b1f2a" height="1" width="1" x="2" y="0"></rect><rect fill="#1b1f2a" height="1" width="1" x="3" y="0"></rect><rect fill="#1b1f2a" height="1" width="1" x="4" y="0"></rect><rect fill="#1b1f2a" height="1" width="1" x="5" y="0"></rect><rect fill="#1b1f2a" height="1" width="1" x="6" y="0"></rect><rect fill="#1b1f2a" height="1" width="1" x="7" y="0"></rect><rect fill="#1b1f2a" height="1" width="1" x="0" y="1"></rect><rect fill="#2a52be" height="1" width="1" x="1" y="1"></rect><rect fill="#2a52be" height="1" width="1" x="2" y="1"></rect><rect fill="#f3f3f3" height="1" width="1" x="3" y="1"></rect><rect fill="#f3f3f3" height="1" width="1" x="4" y="1"></rect><rect fill="#e23b3b" height="1" width="1" x="5" y="1"></rect><rect fill="#e23b3b" height="1" width="1" x="6" y="1"></rect><rect fill="#1b1f2a" height="1" width="1" x="7" y="1"></rect><rect fill="#1b1f2a" height="1" width="1" x="0" y="2"></rect><rect fill="#2a52be" height="1" width="1" x="1" y="2"></rect><rect fill="#2a52be" height="1" width="1" x="2" y="2"></rect><rect fill="#f3f3f3" height="1" width="1" x="3" y="2"></rect><rect fill="#f3f3f3" height="1" width="1" x="4" y="2"></rect><rect fill="#e23b3b" height="1" width="1" x="5" y="2"></rect><rect fill="#e23b3b" height="1" width="1" x="6" y="2"></rect><rect fill="#1b1f2a" height="1" width="1" x="7" y="2"></rect><rect fill="#1b1f2a" height="1" width="1" x="0" y="3"></rect><rect fill="#2a52be" height="1" width="1" x="1" y="3"></rect><rect fill="#2a52be" height="1" width="1" x="2" y="3"></rect><rect fill="#f3f3f3" height="1" width="1" x="3" y="3"></rect><rect fill="#f3f3f3" height="1" width="1" x="4" y="3"></rect><rect fill="#e23b3b" height="1" width="1" x="5" y="3"></rect><rect fill="#e23b3b" height="1" width="1" x="6" y="3"></rect><rect fill="#1b1f2a" height="1" width="1" x="7" y="3"></rect><rect fill="#1b1f2a" height="1" width="1" x="0" y="4"></rect><rect fill="#2a52be" height="1" width="1" x="1" y="4"></rect><rect fill="#2a52be" height="1" width="1" x="2" y="4"></rect><rect fill="#f3f3f3" height="1" width="1" x="3" y="4"></rect><rect fill="#f3f3f3" height="1" width="1" x="4" y="4"></rect><rect fill="#e23b3b" height="1" width="1" x="5" y="4"></rect><rect fill="#e23b3b" height="1" width="1" x="6" y="4"></rect><rect fill="#1b1f2a" height="1" width="1" x="7" y="4"></rect><rect fill="#1b1f2a" height="1" width="1" x="0" y="5"></rect><rect fill="#1b1f2a" height="1" width="1" x="1" y="5"></rect><rect fill="#1b1f2a" height="1" width="1" x="2" y="5"></rect><rect fill="#1b1f2a" height="1" width="1" x="3" y="5"></rect><rect fill="#1b1f2a" height="1" width="1" x="4" y="5"></rect><rect fill="#1b1f2a" height="1" width="1" x="5" y="5"></rect><rect fill="#1b1f2a" height="1" width="1" x="6" y="5"></rect><rect fill="#1b1f2a" height="1" width="1" x="7" y="5"></rect></svg></span><div><b>100 % français</b>Équipe, support et communauté francophones.</div></li>
+<li><span class="zi" data-pix="chest"><svg aria-hidden="true" class="pix" viewbox="0 0 8 8"><rect fill="#4a2a0e" height="1" width="1" x="1" y="0"></rect><rect fill="#4a2a0e" height="1" width="1" x="2" y="0"></rect><rect fill="#4a2a0e" height="1" width="1" x="3" y="0"></rect><rect fill="#4a2a0e" height="1" width="1" x="4" y="0"></rect><rect fill="#4a2a0e" height="1" width="1" x="5" y="0"></rect><rect fill="#4a2a0e" height="1" width="1" x="6" y="0"></rect><rect fill="#4a2a0e" height="1" width="1" x="0" y="1"></rect><rect fill="#c98a45" height="1" width="1" x="1" y="1"></rect><rect fill="#c98a45" height="1" width="1" x="2" y="1"></rect><rect fill="#c98a45" height="1" width="1" x="3" y="1"></rect><rect fill="#c98a45" height="1" width="1" x="4" y="1"></rect><rect fill="#c98a45" height="1" width="1" x="5" y="1"></rect><rect fill="#c98a45" height="1" width="1" x="6" y="1"></rect><rect fill="#4a2a0e" height="1" width="1" x="7" y="1"></rect><rect fill="#4a2a0e" height="1" width="1" x="0" y="2"></rect><rect fill="#a8692a" height="1" width="1" x="1" y="2"></rect><rect fill="#a8692a" height="1" width="1" x="2" y="2"></rect><rect fill="#a8692a" height="1" width="1" x="3" y="2"></rect><rect fill="#a8692a" height="1" width="1" x="4" y="2"></rect><rect fill="#a8692a" height="1" width="1" x="5" y="2"></rect><rect fill="#a8692a" height="1" width="1" x="6" y="2"></rect><rect fill="#4a2a0e" height="1" width="1" x="7" y="2"></rect><rect fill="#4a2a0e" height="1" width="1" x="0" y="3"></rect><rect fill="#4a2a0e" height="1" width="1" x="1" y="3"></rect><rect fill="#4a2a0e" height="1" width="1" x="2" y="3"></rect><rect fill="#f2c94c" height="1" width="1" x="3" y="3"></rect><rect fill="#f2c94c" height="1" width="1" x="4" y="3"></rect><rect fill="#4a2a0e" height="1" width="1" x="5" y="3"></rect><rect fill="#4a2a0e" height="1" width="1" x="6" y="3"></rect><rect fill="#4a2a0e" height="1" width="1" x="7" y="3"></rect><rect fill="#4a2a0e" height="1" width="1" x="0" y="4"></rect><rect fill="#a8692a" height="1" width="1" x="1" y="4"></rect><rect fill="#a8692a" height="1" width="1" x="2" y="4"></rect><rect fill="#f2c94c" height="1" width="1" x="3" y="4"></rect><rect fill="#f2c94c" height="1" width="1" x="4" y="4"></rect><rect fill="#a8692a" height="1" width="1" x="5" y="4"></rect><rect fill="#a8692a" height="1" width="1" x="6" y="4"></rect><rect fill="#4a2a0e" height="1" width="1" x="7" y="4"></rect><rect fill="#4a2a0e" height="1" width="1" x="0" y="5"></rect><rect fill="#a8692a" height="1" width="1" x="1" y="5"></rect><rect fill="#a8692a" height="1" width="1" x="2" y="5"></rect><rect fill="#a8692a" height="1" width="1" x="3" y="5"></rect><rect fill="#a8692a" height="1" width="1" x="4" y="5"></rect><rect fill="#a8692a" height="1" width="1" x="5" y="5"></rect><rect fill="#a8692a" height="1" width="1" x="6" y="5"></rect><rect fill="#4a2a0e" height="1" width="1" x="7" y="5"></rect><rect fill="#4a2a0e" height="1" width="1" x="0" y="6"></rect><rect fill="#a8692a" height="1" width="1" x="1" y="6"></rect><rect fill="#a8692a" height="1" width="1" x="2" y="6"></rect><rect fill="#a8692a" height="1" width="1" x="3" y="6"></rect><rect fill="#a8692a" height="1" width="1" x="4" y="6"></rect><rect fill="#a8692a" height="1" width="1" x="5" y="6"></rect><rect fill="#a8692a" height="1" width="1" x="6" y="6"></rect><rect fill="#4a2a0e" height="1" width="1" x="7" y="6"></rect><rect fill="#4a2a0e" height="1" width="1" x="1" y="7"></rect><rect fill="#4a2a0e" height="1" width="1" x="2" y="7"></rect><rect fill="#4a2a0e" height="1" width="1" x="3" y="7"></rect><rect fill="#4a2a0e" height="1" width="1" x="4" y="7"></rect><rect fill="#4a2a0e" height="1" width="1" x="5" y="7"></rect><rect fill="#4a2a0e" height="1" width="1" x="6" y="7"></rect></svg></span><div><b>Boutique facultative</b>Grades et ZyxCoins, gagnés en jeu ou achetés.</div></li>
+<li><span class="zi" data-pix="xp"><svg aria-hidden="true" class="pix" viewbox="0 0 8 8"><rect fill="#3d9a14" height="1" width="1" x="2" y="0"></rect><rect fill="#3d9a14" height="1" width="1" x="3" y="0"></rect><rect fill="#3d9a14" height="1" width="1" x="4" y="0"></rect><rect fill="#3d9a14" height="1" width="1" x="5" y="0"></rect><rect fill="#3d9a14" height="1" width="1" x="1" y="1"></rect><rect fill="#e4ff9a" height="1" width="1" x="2" y="1"></rect><rect fill="#e4ff9a" height="1" width="1" x="3" y="1"></rect><rect fill="#7ee02b" height="1" width="1" x="4" y="1"></rect><rect fill="#7ee02b" height="1" width="1" x="5" y="1"></rect><rect fill="#3d9a14" height="1" width="1" x="6" y="1"></rect><rect fill="#3d9a14" height="1" width="1" x="0" y="2"></rect><rect fill="#e4ff9a" height="1" width="1" x="1" y="2"></rect><rect fill="#e4ff9a" height="1" width="1" x="2" y="2"></rect><rect fill="#7ee02b" height="1" width="1" x="3" y="2"></rect><rect fill="#7ee02b" height="1" width="1" x="4" y="2"></rect><rect fill="#7ee02b" height="1" width="1" x="5" y="2"></rect><rect fill="#7ee02b" height="1" width="1" x="6" y="2"></rect><rect fill="#3d9a14" height="1" width="1" x="7" y="2"></rect><rect fill="#3d9a14" height="1" width="1" x="0" y="3"></rect><rect fill="#e4ff9a" height="1" width="1" x="1" y="3"></rect><rect fill="#7ee02b" height="1" width="1" x="2" y="3"></rect><rect fill="#7ee02b" height="1" width="1" x="3" y="3"></rect><rect fill="#7ee02b" height="1" width="1" x="4" y="3"></rect><rect fill="#7ee02b" height="1" width="1" x="5" y="3"></rect><rect fill="#7ee02b" height="1" width="1" x="6" y="3"></rect><rect fill="#3d9a14" height="1" width="1" x="7" y="3"></rect><rect fill="#3d9a14" height="1" width="1" x="0" y="4"></rect><rect fill="#7ee02b" height="1" width="1" x="1" y="4"></rect><rect fill="#7ee02b" height="1" width="1" x="2" y="4"></rect><rect fill="#7ee02b" height="1" width="1" x="3" y="4"></rect><rect fill="#7ee02b" height="1" width="1" x="4" y="4"></rect><rect fill="#7ee02b" height="1" width="1" x="5" y="4"></rect><rect fill="#3d9a14" height="1" width="1" x="6" y="4"></rect><rect fill="#3d9a14" height="1" width="1" x="7" y="4"></rect><rect fill="#3d9a14" height="1" width="1" x="0" y="5"></rect><rect fill="#7ee02b" height="1" width="1" x="1" y="5"></rect><rect fill="#7ee02b" height="1" width="1" x="2" y="5"></rect><rect fill="#7ee02b" height="1" width="1" x="3" y="5"></rect><rect fill="#7ee02b" height="1" width="1" x="4" y="5"></rect><rect fill="#7ee02b" height="1" width="1" x="5" y="5"></rect><rect fill="#7ee02b" height="1" width="1" x="6" y="5"></rect><rect fill="#3d9a14" height="1" width="1" x="7" y="5"></rect><rect fill="#3d9a14" height="1" width="1" x="1" y="6"></rect><rect fill="#7ee02b" height="1" width="1" x="2" y="6"></rect><rect fill="#7ee02b" height="1" width="1" x="3" y="6"></rect><rect fill="#7ee02b" height="1" width="1" x="4" y="6"></rect><rect fill="#7ee02b" height="1" width="1" x="5" y="6"></rect><rect fill="#3d9a14" height="1" width="1" x="6" y="6"></rect><rect fill="#3d9a14" height="1" width="1" x="2" y="7"></rect><rect fill="#3d9a14" height="1" width="1" x="3" y="7"></rect><rect fill="#3d9a14" height="1" width="1" x="4" y="7"></rect><rect fill="#3d9a14" height="1" width="1" x="5" y="7"></rect></svg></span><div><b>Communauté active</b>Événements, mini-jeux et récompenses de vote.</div></li>
+</ul>
+<div class="zfoot">
+<span class="zver">Java 1.21 – 26.2</span>
+<a class="btn primary" href="https://zyranex.fr" rel="noopener" target="_blank">Découvrir ZYRANEX</a>
+</div>
+</aside>
+</div>
+</div>
+<p class="offers-note">Offres PrivaHost : prix hors taxes par mois, relevés sur privahost.fr le 4 décembre 2026 (<a href="https://privahost.fr/jeux/minecraft" rel="noopener" target="_blank">détails</a>). Informations ZYRANEX tirées de <a href="https://zyranex.fr" rel="noopener" target="_blank">zyranex.fr</a>.</p>
+</section>
+<section class="band">
+<h2>Prêt à créer ton launcher ?</h2>
+<p>C'est gratuit, et ta configuration reste modifiable à tout moment.</p>
+<div class="actions">
+<a class="btn primary big" href="app.html" id="bandCta">Ouvrir le configurateur<svg aria-hidden="true" class="arr" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="btn big" href="faq.html">Lire la FAQ</a>
+</div>
+</section>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="foot-grid">
+<div>
+<a class="brand" href="index.html"><img alt="" class="logo" height="26" src="logo.svg" width="26"/>AutoLauncher</a>
+<p>AutoLauncher est un projet indépendant. Il n'est ni affilié, ni approuvé par Mojang Studios ou Microsoft. « Minecraft » est une marque de Mojang Studios. Les joueurs se connectent avec leur propre compte Microsoft.</p>
+</div>
+<div>
+<h4>Produit</h4>
+<ul>
+<li><a href="#fonctions">Fonctionnalités</a></li>
+<li><a href="#designs">Designs</a></li>
+<li><a href="#modpacks">Modpacks</a></li>
+<li><a href="faq.html">FAQ</a></li>
+</ul>
+</div>
+<div>
+<h4>Compte</h4>
+<ul>
+<li><a href="/login.html">Connexion</a></li>
+<li><a href="/login.html?mode=signup">Créer un compte</a></li>
+<li><a href="profile.html">Mon profil</a></li>
+</ul>
+</div>
+<div>
+<h4>Partenaires</h4>
+<ul>
+<li><a href="https://privahost.fr" rel="noopener" target="_blank">PrivaHost</a></li>
+<li><a href="https://zyranex.fr" rel="noopener" target="_blank">ZYRANEX</a></li>
+</ul>
+</div>
+</div>
+<div class="foot-bottom">
+<span class="credit">Créé par <a href="https://privahost.fr" rel="noopener" target="_blank">PrivaHost</a></span>
+<div class="foot-partner">
+<span>Partenaire</span>
+<a class="badge" href="https://privahost.fr" rel="noopener" target="_blank" title="PrivaHost.fr">
+<img alt="PrivaHost.fr" height="20" src="partners/privahost.png" width="76"/>
+</a>
+</div>
+</div>
+</div>
+</footer>
+<script src="themes.js"></script>
+<script src="landing_42a013120e.js"></script>
+<script defer="" src="bg_9ee912404a.js"></script>
+<button aria-pressed="true" id="mcbg-toggle" style="position: fixed; right: 14px; bottom: 14px; z-index: 40; font: 600 12px system-ui, sans-serif; color: rgb(207, 203, 230); cursor: pointer; background: rgba(20, 18, 29, 0.82); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 99px; padding: 6px 12px; backdrop-filter: blur(6px);" title="Mettre le fond en pause" type="button">⏸ Fond animé</button></body></html>

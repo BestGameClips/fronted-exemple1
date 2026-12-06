@@ -1,0 +1,37 @@
+AUTOLAUNCHER DOWNLOADER
+=======================
+
+Pages visitées : 6
+Ressources enregistrées : 19
+Erreurs : 0
+
+PAGES VISITÉES :
+https://autolauncher.h-c.fr/
+https://autolauncher.h-c.fr/app.html
+https://autolauncher.h-c.fr/faq.html
+https://autolauncher.h-c.fr/login.html
+https://autolauncher.h-c.fr/login.html?mode=signup
+https://autolauncher.h-c.fr/profile.html
+
+RESSOURCES ENREGISTRÉES :
+https://autolauncher.h-c.fr/account.css?v=20261205
+https://autolauncher.h-c.fr/app.css?v=20261205ui
+https://autolauncher.h-c.fr/app.js?v=20261205ui
+https://autolauncher.h-c.fr/auth.css?v=20261205
+https://autolauncher.h-c.fr/auth.js?v=20261205
+https://autolauncher.h-c.fr/bg.js?v=20261204f
+https://autolauncher.h-c.fr/faq.js?v=20261205a
+https://autolauncher.h-c.fr/landing.js?v=20261205a
+https://autolauncher.h-c.fr/launchers/03790b4c47cd7a7ce6176f3f.exe
+https://autolauncher.h-c.fr/launchers/03790b4c47cd7a7ce6176f3f.jar
+https://autolauncher.h-c.fr/logo.svg
+https://autolauncher.h-c.fr/partners/privahost.png
+https://autolauncher.h-c.fr/partners/zyranex.webp
+https://autolauncher.h-c.fr/preview.css?v=20261205lnch
+https://autolauncher.h-c.fr/profile.css?v=20261205
+https://autolauncher.h-c.fr/profile.js?v=20261205
+https://autolauncher.h-c.fr/site.css?v=20261205a
+https://autolauncher.h-c.fr/themes.js
+https://autolauncher.h-c.fr/vendor/qrcodegen.js
+
+ERREURS :
